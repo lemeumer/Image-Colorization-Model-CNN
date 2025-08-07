@@ -32,7 +32,7 @@ image_colorization/
 
 1. Clone the repository or download the code folder.
 
-   git clone https://github.com/your-username/image_colorization.git
+   git clone https://github.com/lemeumer/image_colorization.git
    cd image_colorization
 
 2. Install dependencies using pip:
@@ -154,3 +154,4 @@ For educational and academic use only.
 No commercial distribution allowed without written permission.
 
 Happy Colorizing! 🎨
+
